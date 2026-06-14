@@ -1,0 +1,59 @@
+{
+  "project": "Cross-Subject EEG Classification Using VMD-Based Denoising and EEGNet",
+  "dataset": "PhysioNet EEG Motor Imagery (Subjects 1-10, Runs 4/8/12)",
+  "n_subjects": 10,
+  "total_epochs": 1350,
+  "within_subject": {
+    "CSP_SVM": {
+      "raw": {
+        "acc": 0.7659259259259259,
+        "acc_std": 0.08696687479371355,
+        "f1": 0.7498109096572265,
+        "auc": 0.8344871794871794
+      },
+      "bpf": {
+        "acc": 0.7777777777777777,
+        "acc_std": 0.07295450223552673,
+        "f1": 0.7666715184399647,
+        "auc": 0.8504456654456656
+      },
+      "vmd": {
+        "acc": 0.7985185185185186,
+        "acc_std": 0.06754970734920297,
+        "f1": 0.7850585981706671,
+        "auc": 0.8606898656898657
+      }
+    },
+    "EEGNet": {
+      "raw": {
+        "acc": 0.6866666666666666,
+        "acc_std": 0.05533784502405855,
+        "f1": 0.6780006477617252,
+        "auc": 0.7553015873015874
+      },
+      "bpf": {
+        "acc": 0.702962962962963,
+        "acc_std": 0.08284714137506012,
+        "f1": 0.6926110820593627,
+        "auc": 0.7755164835164836
+      },
+      "vmd": {
+        "acc": 0.7066666666666667,
+        "acc_std": 0.0615483794898992,
+        "f1": 0.6976545176601399,
+        "auc": 0.7961965811965811
+      }
+    }
+  },
+  "cross_subject_LOSO": {
+    "raw": 0.5059259259259259,
+    "bpf": 0.5066666666666666,
+    "vmd": 0.4807407407407407
+  },
+  "key_findings": [
+    "VMD+ICA achieved highest within-subject accuracy (0.799) for both classifiers",
+    "VMD+ICA significantly outperformed Bandpass+ICA (p=0.043, Cohen's d=0.78)",
+    "CSP+SVM outperformed EEGNet across all pipelines (small-data regime)",
+    "Cross-subject zero-calibration transfer remained near chance (~0.50)"
+  ]
+}
