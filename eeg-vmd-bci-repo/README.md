@@ -47,7 +47,19 @@ learning classifier (CSP + SVM) and a deep learning model (EEGNet).
 | VMD + ICA       | 0.481     |
 
 All pipelines remain near chance across subjects — see `figures/cross_subject_gap.png`.
+## Figures
 
+### Main comparison — VMD wins for both classifiers
+![Main comparison](figures/main_comparison.png)
+
+### Per-subject accuracy across all conditions
+![Per-subject heatmap](figures/per_subject_heatmap.png)
+
+### Cross-subject generalization gap
+![Cross-subject gap](figures/cross_subject_gap.png)
+
+### VMD denoising methodology
+![VMD methodology](figures/vmd_methodology.png)
 ---
 
 ## Pipeline Overview
